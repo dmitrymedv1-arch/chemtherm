@@ -3463,7 +3463,7 @@ def main():
     apply_scientific_style()
 
     with st.sidebar:
-        st.title("⚡ Perovskite Analyzer")
+        st.title("ChemTherm analysis of proton-conducting perovskites")
         st.markdown("---")
 
         st.subheader("📂 Data Upload")
